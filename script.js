@@ -57,6 +57,7 @@ let myPostalCode = 3912
 
 // code inside the curly brackets will only run, if the condition evaluates to "true"
 
+
 let isRaining = true
 
 // print something in console if isRaining is true...
